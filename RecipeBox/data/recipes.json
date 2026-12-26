@@ -1,0 +1,154 @@
+[
+ {
+  "id": 1,
+  "name": "Phở bò",
+  "category": "Món chính",
+  "cuisine": "Việt Nam",
+  "time": 180,
+  "difficulty": "Khó",
+  "servings": 4,
+  "favorite": true,
+  "ingredients": [
+   "Bánh phở",
+   "Thịt bò",
+   "Hành",
+   "Quế"
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Cơm tấm",
+  "category": "Món chính",
+  "cuisine": "Việt Nam",
+  "time": 60,
+  "difficulty": "Vừa",
+  "servings": 2,
+  "favorite": false,
+  "ingredients": [
+   "Gạo tấm",
+   "Sườn heo",
+   "Trứng"
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Gỏi cuốn",
+  "category": "Món phụ",
+  "cuisine": "Việt Nam",
+  "time": 30,
+  "difficulty": "Dễ",
+  "servings": 3,
+  "favorite": false,
+  "ingredients": [
+   "Bánh tráng",
+   "Tôm",
+   "Bún",
+   "Rau sống"
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Chè đậu xanh",
+  "category": "Tráng miệng",
+  "cuisine": "Việt Nam",
+  "time": 45,
+  "difficulty": "Dễ",
+  "servings": 4,
+  "favorite": false,
+  "ingredients": [
+   "Đậu xanh",
+   "Đường",
+   "Nước cốt dừa"
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Trà đào",
+  "category": "Đồ uống",
+  "cuisine": "Khác",
+  "time": 15,
+  "difficulty": "Dễ",
+  "servings": 2,
+  "favorite": true,
+  "ingredients": [
+   "Trà",
+   "Đào ngâm",
+   "Sả"
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Sushi cuộn",
+  "category": "Món chính",
+  "cuisine": "Châu Á",
+  "time": 75,
+  "difficulty": "Khó",
+  "servings": 2,
+  "favorite": false,
+  "ingredients": [
+   "Cơm",
+   "Rong biển",
+   "Cá hồi"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Kimchi",
+  "category": "Món phụ",
+  "cuisine": "Châu Á",
+  "time": 120,
+  "difficulty": "Vừa",
+  "servings": 6,
+  "favorite": false,
+  "ingredients": [
+   "Cải thảo",
+   "Ớt bột",
+   "Tỏi"
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Spaghetti bò bằm",
+  "category": "Món chính",
+  "cuisine": "Châu Âu",
+  "time": 40,
+  "difficulty": "Vừa",
+  "servings": 2,
+  "favorite": false,
+  "ingredients": [
+   "Mì Ý",
+   "Thịt bò",
+   "Cà chua"
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Tiramisu",
+  "category": "Tráng miệng",
+  "cuisine": "Châu Âu",
+  "time": 90,
+  "difficulty": "Vừa",
+  "servings": 6,
+  "favorite": false,
+  "ingredients": [
+   "Mascarpone",
+   "Cà phê",
+   "Bánh ladyfinger"
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Sinh tố bơ",
+  "category": "Đồ uống",
+  "cuisine": "Việt Nam",
+  "time": 10,
+  "difficulty": "Dễ",
+  "servings": 1,
+  "favorite": false,
+  "ingredients": [
+   "Bơ",
+   "Sữa đặc",
+   "Đá"
+  ]
+ }
+]
