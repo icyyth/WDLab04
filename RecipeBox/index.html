@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RecipeBox</title><link rel="stylesheet" href="styles.css"><script src="js/app.js" defer></script></head><body>
+<main class="main">
+<h1>RecipeBox — Sổ công thức của tôi</h1>
+<section class="stats" id="stats"></section>
+<section class="panel">
+ <input id="search" type="search" placeholder="Tìm theo tên món hoặc nguyên liệu…">
+ <div class="toolbar">
+  <div class="chips" id="cats"><button class="chip active" data-cat="all">Tất cả</button><button class="chip" data-cat="Món chính">Món chính</button><button class="chip" data-cat="Món phụ">Món phụ</button><button class="chip" data-cat="Tráng miệng">Tráng miệng</button><button class="chip" data-cat="Đồ uống">Đồ uống</button></div>
+  <select id="level"><option value="all">Mọi độ khó</option><option>Dễ</option><option>Vừa</option><option>Khó</option></select>
+  <select id="sort"><option value="newest">Mới thêm</option><option value="name">Tên A → Z</option><option value="time">Nấu nhanh nhất</option></select>
+  <label><input type="checkbox" id="fav"> Chỉ món yêu thích</label>
+  <button class="btn btn-ghost" id="restore">↺ Dữ liệu gốc</button>
+ </div>
+ <div class="state" id="state" hidden></div><div class="book-grid" id="grid"></div>
+</section>
+<section class="panel"><h2 id="form-title">Thêm công thức</h2>
+<form id="form" novalidate><input type="hidden" name="id"><div class="form-grid">
+ <div class="field"><label>Tên món<input name="name"></label><small class="error"></small></div>
+ <div class="field"><label>Loại<select name="category"><option value="">-- Chọn --</option><option>Món chính</option><option>Món phụ</option><option>Tráng miệng</option><option>Đồ uống</option></select></label><small class="error"></small></div>
+ <div class="field"><label>Ẩm thực<select name="cuisine"><option>Việt Nam</option><option>Châu Á</option><option>Châu Âu</option><option>Khác</option></select></label></div>
+ <div class="field"><label>Thời gian (phút)<input name="time" type="number"></label><small class="error"></small></div>
+ <div class="field"><label>Độ khó<select name="difficulty"><option>Dễ</option><option>Vừa</option><option>Khó</option></select></label></div>
+ <div class="field"><label>Khẩu phần: <output id="serv">2</output><input name="servings" type="range" min="1" max="10" value="2"></label></div>
+ <div class="field field-wide"><label>Nguyên liệu (mỗi dòng một loại)<textarea name="ingredients" rows="4"></textarea></label><small class="error"></small></div>
+</div><button class="btn btn-primary">Lưu</button> <button class="btn btn-ghost" type="reset">Làm mới</button></form></section>
+<section class="panel"><h2>Tìm món trên TheMealDB</h2>
+<form class="explore-form" id="api-form"><input id="api-q" type="search" placeholder="VD: chicken" required><button class="btn btn-primary">Tìm</button></form>
+<p id="api-state"></p><ul class="explore-list" id="api-list"></ul></section>
+</main>
+<dialog class="modal" id="dialog"><div class="modal-content" id="detail"></div><form method="dialog"><button class="btn btn-ghost">Đóng</button></form></dialog>
+</body></html>
